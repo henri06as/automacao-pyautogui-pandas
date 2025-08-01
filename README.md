@@ -12,7 +12,7 @@ Este projeto automatiza o preenchimento de dados de uma planilha CSV (Excel) em 
 
 ## 🧠 Tecnologias utilizadas
 
-- Python 3.x
+- Python 
 - [pandas](https://pypi.org/project/pandas/)
 - [pyautogui](https://pypi.org/project/PyAutoGUI/)
 
